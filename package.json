@@ -1,0 +1,30 @@
+{
+  "name": "prometheus-discord-bot",
+  "version": "2.0.0",
+  "description": "Bot de Discord para obfuscação de código Lua usando Prometheus",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "obfuscator",
+    "lua",
+    "prometheus"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "axios": "^1.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
